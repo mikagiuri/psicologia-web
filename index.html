@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psicología · 2.º de Bachillerato</title>
+<meta name="description" content="Psicología de 2.º de Bachillerato: teoría, tarjetas, cuestionarios, experimentos clásicos y casos clínicos, con puentes hacia la Filosofía.">
+<meta name="theme-color" content="#f0ece3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="media/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="media/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Filosofía">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&display=swap">
+<link rel="stylesheet" href="css/bundle.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Psicología · 2.º de Bachillerato">
+<meta property="og:description" content="Psicología de 2.º de Bachillerato: teoría, tarjetas, cuestionarios, experimentos clásicos y casos clínicos, con puentes hacia la Filosofía.">
+<meta property="og:image" content="https://mikagiuri.github.io/psicologia-web/media/icons/icon-512.png">
+<!-- (07-10) og:url, canonical, og:image y twitter:* absolutos: el build (tools/seo_lib.js) los reescribe con la URL de cada web publicada -->
+<meta property="og:url" content="https://mikagiuri.github.io/psicologia-web/">
+<meta property="og:site_name" content="Psicología">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Psicología · 2.º de Bachillerato">
+<meta name="twitter:description" content="Psicología de 2.º de Bachillerato: teoría, tarjetas, cuestionarios, experimentos clásicos y casos clínicos, con puentes hacia la Filosofía.">
+<meta name="twitter:image" content="https://mikagiuri.github.io/psicologia-web/media/icons/icon-512.png">
+<link rel="canonical" href="https://mikagiuri.github.io/psicologia-web/">
+</head>
+<body>
+
+<a class="skiplink" href="#contenido">Saltar al contenido</a>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#psi"><span class="owl" aria-hidden="true">🦉</span> Psicología</a>
+    <nav class="tabs" id="tabs" aria-label="Secciones">
+      <div class="navsec"><span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Estudiar</span><div class="navmenu"><button data-view="teoria" aria-current="true">Teoría</button><button data-view="tarjetas">Tarjetas</button></div></div><div class="navsec"><span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Practicar</span><div class="navmenu"><button data-view="cuestionarios">Cuestionarios</button><button data-view="retos">Reto</button></div></div><div class="navsec"><span class="navgroup" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Investigar</span><div class="navmenu"><button data-view="experimentos">Experimentos</button><button data-view="casos_clinicos">Casos clínicos</button></div></div>
+    </nav>
+    <button class="navtoggle" id="navtoggle" aria-label="Abrir menú de secciones" aria-expanded="false">☰</button>
+    <button class="theme" id="theme" title="Cambiar tema" aria-label="Cambiar tema">◐</button>
+    <button class="theme" id="a11ybtn" title="Lectura: escuchar, letra y espaciado" aria-label="Lectura: escuchar, letra y espaciado" aria-expanded="false" aria-controls="a11ypanel">Aa</button>
+  </div>
+</header>
+<!-- DUA (P1, P2 y P7, 24-10): panel «Aa» (js/accesibilidad.js, js/escuchar.js, css/accesibilidad.css). Flota: no desplaza nada. -->
+<div class="a11y-panel" id="a11ypanel" role="dialog" aria-labelledby="a11ytit" hidden>
+  <p class="a11y-tit" id="a11ytit">Ajustes de lectura</p>
+  <button type="button" class="a11y-escuchar" id="a11yescuchar">▶ Escuchar esta página</button>
+  <p class="a11y-aviso" id="a11yaviso" role="status" hidden></p>
+  <fieldset>
+    <legend>Tamaño de letra</legend>
+    <div class="a11y-seg" data-a11y="tam">
+      <button type="button" data-v="90" aria-label="Letra más pequeña">A−</button>
+      <button type="button" data-v="100" aria-label="Letra normal">A</button>
+      <button type="button" data-v="125" aria-label="Letra más grande">A+</button>
+      <button type="button" data-v="150" aria-label="Letra mucho más grande">A++</button>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Interlineado</legend>
+    <div class="a11y-seg" data-a11y="lh">
+      <button type="button" data-v="normal">Normal</button>
+      <button type="button" data-v="amplio">Amplio</button>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Espacio entre letras y palabras</legend>
+    <div class="a11y-seg" data-a11y="esp">
+      <button type="button" data-v="normal">Normal</button>
+      <button type="button" data-v="amplio">Amplio</button>
+    </div>
+  </fieldset>
+  <label class="a11y-fila"><span>Tipo de letra</span>
+    <select id="a11yfuente">
+      <option value="web">La de la web</option>
+      <option value="atkinson">Atkinson Hyperlegible</option>
+      <option value="sistema">La del sistema</option>
+      <option value="opendyslexic">OpenDyslexic (preferencia personal)</option>
+    </select>
+  </label>
+  <p class="a11y-nota" id="a11ynotaod" hidden>A algunas personas OpenDyslexic les resulta más cómoda, pero no hay pruebas de que ayude a leer mejor.</p>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="izq"> <span>Alinear el texto a la izquierda</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="contraste"> <span>Más contraste</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="mov"> <span>Reducir el movimiento</span></label>
+  <label class="a11y-chk"><input type="checkbox" data-a11y="dicc"> <span>Definiciones del Diccionario en el texto</span></label>
+  <button type="button" class="a11y-reset" id="a11yreset">Restablecer</button>
+  <p class="a11y-pie">Los ajustes se guardan solo en este dispositivo.</p>
+</div>
+<div class="a11y-bar" id="a11ybar" role="region" aria-label="Lectura en voz alta" hidden>
+  <button type="button" id="a11ypausa" aria-label="Pausar">⏸</button>
+  <button type="button" id="a11ysig" aria-label="Párrafo siguiente">⏭</button>
+  <select id="a11yvel" aria-label="Velocidad">
+    <option value="0.8">0,8×</option>
+    <option value="1" selected>1×</option>
+    <option value="1.25">1,25×</option>
+  </select>
+  <button type="button" id="a11yparar" aria-label="Parar">■</button>
+</div>
+
+<main class="wrap" id="contenido">
+  <section class="view" id="psi"></section>
+  <section class="view" id="teoria">
+    <div class="filterbar" id="theoryfilter" role="group" aria-label="Filtrar temas"></div>
+    <div class="chips" id="theorychips" role="group" aria-label="Elegir tema"></div>
+    <div class="theory-layout">
+      <nav class="toc" id="toc" aria-label="Índice del tema"></nav>
+      <article class="theory" id="theorybody"></article>
+    </div>
+  </section>
+
+  <section class="view" id="experimentos">
+    <h1>Experimentos</h1>
+    <p class="lead">Los experimentos clásicos de la psicología, uno por ficha: qué querían saber, cómo se hizo, qué salió y qué críticas ha recibido.</p>
+    <div id="experimentosbody"></div>
+  </section>
+
+  <section class="view" id="casos_clinicos">
+    <h1>Casos clínicos</h1>
+    <p class="lead">Casos históricos documentados y casos simulados para entender conceptos de la psicología: qué se sabe, qué preguntas plantean y qué tendría que salir.</p>
+    <div id="casos_clinicosbody"></div>
+  </section>
+  <section class="view" id="tarjetas">
+    <p class="eyebrow">Herramienta</p>
+    <h1 class="title">Tarjetas</h1>
+    <p class="lead">Repaso con tarjetas: pulsa la tarjeta (o la barra espaciadora) para darle la vuelta. Marca las que ya dominas; tu avance se guarda en este navegador.</p>
+    <div class="filterbar" id="deckfilter" role="group" aria-label="Filtrar barajas"></div>
+    <div class="chips" id="deckchips" role="group" aria-label="Elegir baraja"></div>
+    <div class="fc-stage">
+      <div class="fc-meta"><span id="deckname"></span><span class="count" id="fccount"></span></div>
+      <button class="card" id="card" aria-label="Tarjeta: pulsa para girar">
+        <div class="card-inner" id="cardinner">
+          <div class="face front">
+            <span class="side">Anverso</span>
+            <div class="emoji" id="fcemoji" aria-hidden="true"></div>
+            <div class="front-t" id="fcfront"></div>
+            <div class="hint">Pulsa para ver la respuesta</div>
+          </div>
+          <div class="face back">
+            <span class="side">Reverso</span>
+            <div class="back-t" id="fcback"></div>
+          </div>
+        </div>
+      </button>
+      <div class="progress"><i id="fcprog"></i></div>
+      <div class="fc-ctrl">
+        <button class="icon-btn" id="fcprev" aria-label="Anterior">‹</button>
+        <button class="known-btn" id="fcknown">Ya la sé</button>
+        <button class="icon-btn" id="fcshuf" aria-label="Barajar" title="Barajar">⇄</button>
+        <button class="icon-btn" id="fcnext" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+    <div id="itin-tarjetas"></div>
+  </section>
+  <section class="view" id="cuestionarios">
+    <p class="eyebrow">Herramienta</p>
+    <h1 class="title">Cuestionarios</h1>
+    <p class="lead">Autoevaluación con corrección al instante y explicación de cada respuesta. Se guarda tu mejor puntuación en este navegador.</p>
+    <div class="filterbar" id="quizfilter" role="group" aria-label="Filtrar cuestionarios"></div>
+    <div class="chips" id="quizchips" role="group" aria-label="Elegir cuestionario"></div>
+    <div class="quiz" id="quizbox"></div>
+    <div id="itin-quiz"></div>
+  </section>
+
+  <section class="view" id="retos">
+    <p class="eyebrow">Herramienta</p>
+    <h1 class="title">Retos</h1>
+    <p class="lead">Repasa jugando: contrarreloj, con puntos por velocidad y racha. Tu mejor marca se guarda en este navegador.</p>
+    <div id="retosbox"></div>
+  </section>
+  <section class="view" id="mapa">
+    <p class="eyebrow">Orientación</p>
+    <h1 class="title">Mapa de la web</h1>
+    <p class="lead">Todo lo que hay en esta web, en el mismo orden que el menú, y los temas de cada materia. Pulsa cualquier nombre para ir allí.</p>
+    <div id="mapabox"></div>
+  </section>
+
+  <section class="view" id="fuentes">
+    <p class="eyebrow">Aviso</p>
+    <h1 class="title">Fuentes y aviso</h1>
+    <p class="lead">Todo el material es de elaboración propia, salvo las citas y los fragmentos de obras clásicas, que se reproducen literalmente indicando su autor y su obra. Se usan sin ánimo de lucro y solo con fines pedagógicos y divulgativos.</p>
+    <article class="theory">
+      <h2>Psicología: currículo y contenidos</h2>
+      <ul>
+        <li>El temario de Psicología sigue los saberes básicos del <a href="https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2023/07/2303570a.pdf" target="_blank" rel="noopener">Decreto 76/2023, de 30 de mayo, de establecimiento del currículo de Bachillerato en la Comunidad Autónoma de Euskadi</a> (BOPV n.º 109, 9 de junio de 2023; Anexo II corregido en el BOPV n.º 140, 24 de julio de 2023).</li>
+        <li>Teoría, tarjetas, cuestionarios, fichas de experimentos y casos: elaboración propia. No se reproduce texto de libros de texto. Las definiciones atribuidas a un autor van parafraseadas y así se indica.</li>
+        <li>Cada ficha de «Experimentos» nombra a sus autores y el año del estudio original, y recoge las críticas y los intentos de repetirlo que se conocen.</li>
+        <li>En «Casos clínicos», los casos históricos son de personas cuyo caso está publicado y figura en los manuales. Los casos simulados están escritos para el aula y no corresponden a ninguna persona real.</li>
+        <li>Las pruebas interactivas de «Experimentos» funcionan en tu dispositivo: no guardan ni envían tus respuestas.</li>
+      </ul>
+    </article>
+  </section>
+</main>
+<footer class="wrap sitefoot"><a href="#mapa">Mapa de la web</a> · <a href="#fuentes">Fuentes y aviso</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a><span class="sitefoot-ver" translate="no"></span></footer>
+<script>/* Versión publicada en el pie, leída de sw.js (VERSION), para no tener que cambiarla a mano (17-10-2026) */
+(function(){var s=document.querySelector(".sitefoot-ver");if(!s||!window.fetch)return;fetch("sw.js",{cache:"no-cache"}).then(function(r){return r.ok?r.text():"";}).then(function(t){var m=/VERSION\s*=\s*"(v\d+)/.exec(t);if(m)s.textContent=" · "+m[1];}).catch(function(){});})();</script>
+<script src="js/store.js"></script>
+<script src="js/accesibilidad.js"></script>
+<script src="js/escuchar.js"></script>
+<script src="js/data.js"></script>
+<script src="js/flashcards.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/retosview.js"></script>
+<script src="js/theory.js"></script>
+<script src="js/theoryview.js"></script>
+<script>window.markmap = { autoLoader: { manual: true } };</script>
+<script src="js/mobile.js"></script>
+<script src="js/app.js"></script>
+<script src="js/navctx.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/search.js"></script>
+<script src="js/resume.js"></script>
+<script src="js/itinerario.js"></script>
+<script src="js/psicologia_externos.js"></script>
+<script src="js/puentes_psicologia.js"></script>
+<script src="js/experimentos.js"></script>
+<script src="js/casos_clinicos.js"></script>
+<script src="js/compacto.js"></script>
+<script src="js/nav_toc.js"></script>
+<script>
+  /* PWA: registra el service worker (offline + instalable). Falla en silencio
+     en contextos sin SW (p. ej. la copia descargable de un solo archivo). */
+  if ("serviceWorker" in navigator) {
+    addEventListener("load", function(){
+      navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(function(){});
+    });
+  }
+</script>
+</body>
+</html>
