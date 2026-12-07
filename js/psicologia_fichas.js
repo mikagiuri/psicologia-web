@@ -712,6 +712,106 @@ const EXPERIMENTOS = [
    ],
    "pensar": "¿Hay alguna condición que haga aceptable el engaño? Intenta formularla como una regla general y busca un caso que la ponga en apuros."
   }
+ },
+ {
+  "id": "situacion-extrana",
+  "tema": "psi-afectividad",
+  "titulo": "La situación extraña",
+  "quien": "Mary Ainsworth y colaboradores, Baltimore; Patterns of Attachment, 1978",
+  "cifras": [
+   [
+    "8",
+    "episodios breves, de unos tres minutos"
+   ],
+   [
+    "2",
+    "separaciones y dos reencuentros con la madre"
+   ],
+   [
+    "3",
+    "patrones de apego descritos"
+   ]
+  ],
+  "pregunta": "¿Cómo se puede observar la calidad del vínculo entre un niño pequeño y quien lo cuida?",
+  "montaje": "Un niño de alrededor de un año entra con su madre en una sala desconocida con juguetes. En ocho episodios breves, entra una persona extraña, la madre sale y deja al niño con ella, vuelve, sale de nuevo y lo deja solo, vuelve la extraña y, al final, vuelve la madre. Los observadores, tras un espejo, anotan sobre todo qué hace el niño en los dos reencuentros.",
+  "resultado": "Ainsworth describió tres patrones. En el <strong>apego seguro</strong>, el más frecuente en su muestra (alrededor de dos de cada tres niños), el niño protesta al quedarse solo, busca a la madre cuando vuelve, se calma pronto y sigue jugando. En el <strong>evitativo</strong>, apenas protesta y evita a la madre al volver. En el <strong>ambivalente</strong>, se angustia mucho, y al volver la madre la busca y la rechaza a la vez.",
+  "interpretacion": "Lo que revela el vínculo no es cuánto llora el niño cuando la madre se va, sino cómo la usa cuando vuelve: si le sirve para calmarse y volver a explorar. Ainsworth relacionó el apego seguro con una crianza <strong>sensible</strong>, la que capta las señales del niño y responde a ellas. La prueba convirtió la teoría de Bowlby en algo que se podía observar y medir.",
+  "criticas": "La prueba es breve y artificial, y se ideó con familias estadounidenses de clase media. Marinus van IJzendoorn y Pieter Kroonenberg reunieron en 1988 estudios de ocho países: el apego seguro era el más frecuente en todos, pero la proporción de los otros dos variaba (más evitativo en Alemania, más ambivalente en Japón e Israel), lo que hace pensar que la prueba mide también costumbres de crianza. Jerome Kagan objetó que parte de lo observado se debe al temperamento del niño. Y la continuidad entre el apego infantil y la vida adulta es solo moderada.",
+  "filosofia": [
+   [
+    "fil-t2",
+    4,
+    "¿Naturaleza o cultura?: el debate sobre qué es el amor"
+   ],
+   [
+    "fil-t5",
+    11,
+    "Ética del cuidado: la relación entre quien cuida y quien es cuidado"
+   ]
+  ],
+  "pensar": "Si lo que se considera un buen vínculo cambia de una cultura a otra, ¿quién decide qué es criar bien?"
+ },
+ {
+  "id": "kauai",
+  "tema": "psi-vida",
+  "titulo": "Los niños de Kauai",
+  "quien": "Emmy Werner y Ruth Smith, isla de Kauai (Hawái), desde 1955",
+  "cifras": [
+   [
+    "698",
+    "niños nacidos en 1955, seguidos durante cuarenta años"
+   ],
+   [
+    "1 de cada 3",
+    "crecía con varios factores de riesgo a la vez"
+   ],
+   [
+    "1 de cada 3",
+    "de esos niños llegó a ser un adulto competente y afectuoso"
+   ]
+  ],
+  "pregunta": "¿Están condenados los niños que crecen en la adversidad?",
+  "montaje": "Es un estudio longitudinal: sigue a las mismas personas a lo largo del tiempo. El equipo estudió a todos los niños nacidos en la isla en 1955 y volvió a evaluarlos al año, a los dos, a los diez, a los dieciocho, a los treinta y dos y a los cuarenta años, con entrevistas, informes médicos y escolares y registros públicos. Se fijó en los que acumulaban cuatro o más factores de riesgo antes de los dos años: pobreza, complicaciones en el parto, familias en conflicto, padres con alcoholismo o enfermedad mental.",
+  "resultado": "Dos de cada tres niños de alto riesgo tuvieron problemas serios de aprendizaje, de conducta o de salud mental antes de los dieciocho años. Pero el otro tercio creció bien: estudió, trabajó, formó relaciones estables. Y muchos de los que habían tenido problemas en la adolescencia se habían recuperado al llegar a los treinta o los cuarenta.",
+  "interpretacion": "Werner buscó qué distinguía a los que salieron adelante. Encontró <strong>factores de protección</strong> en tres niveles: en el niño (un temperamento sociable, sentirse capaz), en la familia (un vínculo estrecho con al menos un adulto estable, que muchas veces no era el padre ni la madre) y en la comunidad (una maestra, un vecino, un grupo). El riesgo no es un destino: cuenta el balance entre lo que daña y lo que protege.",
+  "criticas": "Es una sola isla y una sola generación, así que hay que ser prudentes al generalizar. Los estudios de este tipo muestran qué va unido a salir adelante, pero no prueban que sea su causa. Y la palabra «resiliencia» se ha usado después para cargar toda la responsabilidad sobre la persona, cuando el propio estudio muestra que depende en gran parte de los apoyos que tiene alrededor.",
+  "filosofia": [
+   [
+    "fil-t2",
+    8,
+    "El sentido de la existencia: Frankl y un porqué para vivir"
+   ],
+   [
+    "fil-t5",
+    2,
+    "La libertad, condición de la moral"
+   ]
+  ],
+  "pensar": "Si salir adelante depende tanto de tener a alguien al lado, ¿qué parte del mérito es de quien sale adelante? ¿Y qué debe una sociedad a quien no tuvo a nadie?"
+ },
+ {
+  "id": "parque-ratas",
+  "tema": "psi-vida",
+  "titulo": "El parque de las ratas",
+  "quien": "Bruce Alexander y colaboradores, Universidad Simon Fraser (Canadá), 1978-1981",
+  "pregunta": "¿Engancha la droga por sí sola, o depende de cómo se vive?",
+  "montaje": "En los experimentos clásicos, una rata sola en una jaula pequeña podía tomar una droga apretando una palanca, y la tomaba sin parar. Alexander sospechó que la jaula tenía algo que ver. Construyó un recinto amplio, con serrín, ruedas, escondites y entre dieciséis y veinte ratas de los dos sexos: el «parque de las ratas». Comparó cuánta agua con morfina, endulzada para tapar el sabor amargo, bebían las ratas del parque y las que vivían solas en jaulas corrientes.",
+  "resultado": "Las ratas aisladas bebieron mucha más agua con morfina que las del parque, que casi siempre prefirieron el agua sola. Incluso ratas que llevaban semanas obligadas a tomar morfina redujeron el consumo al pasar al parque.",
+  "interpretacion": "Para Alexander, la adicción no se explica solo por la química de la sustancia: el aislamiento, el aburrimiento y la falta de alternativas empujan a consumir. Un dato de la misma época apunta en esa dirección: según los estudios de Lee Robins, muchos soldados estadounidenses consumieron heroína en la guerra de Vietnam, y la gran mayoría la dejó al volver a casa.",
+  "criticas": "Las principales revistas rechazaron el estudio, y no todos los intentos de repetirlo han dado el mismo resultado: en alguno no hubo diferencias entre los grupos. El sabor de la morfina y la estirpe de las ratas pueden haber influido. Hoy se acepta una versión moderada: el entorno pesa, pero la sustancia también, y hay drogas que enganchan aunque se viva bien. El experimento se ha contado a menudo con más seguridad de la que permiten sus datos.",
+  "filosofia": [
+   [
+    "fil-t5",
+    4,
+    "Las grandes éticas materiales: el incontinente de Aristóteles, que sabe lo que le conviene y no lo hace"
+   ],
+   [
+    "fil-t5",
+    2,
+    "La libertad, condición de la moral"
+   ]
+  ],
+  "pensar": "Si el entorno pesa tanto en la adicción, ¿sigue teniendo sentido castigar a quien consume? ¿Qué cambiaría si se tratara como un problema de salud y de soledad?"
  }
 ];
 const CASOS_CLINICOS = [
@@ -1238,6 +1338,190 @@ const CASOS_CLINICOS = [
    ]
   ],
   "rotulo": "Caso simulado"
+ },
+ {
+  "id": "contrasenas",
+  "tema": "psi-afectividad",
+  "titulo": "Las contraseñas",
+  "resumen": "Caso escrito para el aula; no corresponde a ninguna persona real. Una chica de 17 años lleva ocho meses con su pareja. Sus amigas dicen que casi no la ven.",
+  "hechos": [
+   "Al principio él le escribía a todas horas y a ella le parecía una prueba de cariño.",
+   "Le pidió las contraseñas «porque quien no tiene nada que esconder las da». Ella se las dio.",
+   "Se enfada si ella tarda en contestar o si queda con sus amigas; después llora, pide perdón y le hace un regalo.",
+   "Ella ha dejado el equipo de balonmano porque a él no le gustaba que viajara los fines de semana.",
+   "Cuando una amiga le dice que eso no es normal, contesta: «Es que me quiere mucho, y cuando está bien es el mejor».",
+   "Últimamente duda de sí misma: él le dice que exagera y que se inventa las discusiones."
+  ],
+  "preguntas": [
+   [
+    "¿Qué señales de alarma de una relación que hace daño aparecen?",
+    "El control del móvil y de las contraseñas, el aislamiento de las amigas, el abandono de una afición, hacerla sentir culpable de sus enfados y hacerla dudar de su memoria (luz de gas)."
+   ],
+   [
+    "¿Qué mitos del amor romántico sostienen la situación?",
+    "Los celos y el control como prueba de amor, la entrega total («quien quiere lo da todo») y la idea de que el amor lo puede todo y él cambiará."
+   ],
+   [
+    "¿Qué fases del ciclo de Walker se reconocen, y por qué atan?",
+    "Tensión, estallido (el enfado) y arrepentimiento con regalos. El arrepentimiento alimenta la esperanza y actúa como un refuerzo intermitente: «cuando está bien es el mejor»."
+   ],
+   [
+    "¿Qué puede hacer una amiga?",
+    "No juzgarla ni obligarla a elegir, seguir a su lado, decirle con claridad lo que ve y lo que le preocupa, y animarla a hablar con una persona adulta de confianza o con un servicio de ayuda. Aislarla más, alejándose de ella, es lo que menos ayuda."
+   ]
+  ],
+  "pensar": "Ella dio las contraseñas porque quiso. ¿Fue una decisión libre? ¿Qué tendría que darse para que lo fuera?",
+  "filosofia": [
+   [
+    "fil-t5",
+    5,
+    "La ética formal de Kant: tratar a la persona como fin y nunca solo como medio"
+   ],
+   [
+    "fil-t6",
+    12,
+    "Feminismo y perspectiva de género"
+   ]
+  ],
+  "rotulo": "Caso simulado"
+ },
+ {
+  "id": "escaparate",
+  "tema": "psi-afectividad",
+  "titulo": "El escaparate",
+  "resumen": "Caso escrito para el aula; no corresponde a ninguna persona real. Un chico de 16 años saca buenas notas y juega bien al baloncesto, pero dice que «no vale para nada».",
+  "hechos": [
+   "Pasa unas tres horas al día mirando perfiles de chicos de su edad con cuerpos de gimnasio, viajes y muchos seguidores.",
+   "Borra sus fotos si en una hora no llegan a cierto número de «me gusta».",
+   "Cuando saca un 8 piensa en quién ha sacado un 9.",
+   "Si falla un tiro decisivo, se dice: «Soy un inútil, siempre lo estropeo todo».",
+   "Sus padres le repiten que es estupendo en todo. A él le suena a falso."
+  ],
+  "preguntas": [
+   [
+    "Distingue en el caso el autoconcepto y la autoestima.",
+    "Su autoconcepto podría ser bastante exacto (buen estudiante, buen jugador); lo que falla es la valoración: se juzga con dureza a pesar de sus logros."
+   ],
+   [
+    "Aplica la fórmula de James.",
+    "Sus éxitos son altos, pero sus pretensiones lo son más (ser el mejor en todo, gustar a todos), así que el cociente sale bajo."
+   ],
+   [
+    "¿Qué papel tiene la comparación social?",
+    "Se compara hacia arriba y con escaparates: los mejores momentos de otros, elegidos y retocados, frente a su vida entera."
+   ],
+   [
+    "¿Por qué no funcionan los elogios de sus padres? ¿Qué podría ayudar más?",
+    "Los elogios generales y sin motivo no cambian la autoestima (Baumeister). Ayuda más bajar las pretensiones a metas concretas, reducir la comparación y tratarse como trataría a un amigo que falla un tiro (autocompasión)."
+   ]
+  ],
+  "pensar": "Los estoicos decían que lo que piensen los demás no depende de nosotros. ¿Se puede dejar de necesitar la aprobación ajena, o somos demasiado sociales para eso?",
+  "filosofia": [
+   [
+    "fil-helenismo",
+    1,
+    "Las escuelas helenísticas: lo que depende de nosotros"
+   ],
+   [
+    "hf-siglo21",
+    3,
+    "Poder, información y rendimiento: Byung-Chul Han"
+   ]
+  ],
+  "rotulo": "Caso simulado"
+ },
+ {
+  "id": "domingos",
+  "tema": "psi-vida",
+  "titulo": "Los domingos",
+  "resumen": "Caso escrito para el aula; no corresponde a ninguna persona real. A un chico de 17 años se le murió hace tres meses su abuelo, con quien comía todos los domingos.",
+  "hechos": [
+   "Las primeras semanas no lloró y siguió con su vida. Su madre pensó que «no le había afectado».",
+   "Ahora hay días en que se ríe con sus amigos y, al volver a casa, se siente culpable por haberse reído.",
+   "Los domingos está irritable y discute por cualquier cosa.",
+   "Ha leído que el duelo tiene cinco fases y le preocupa «estar haciéndolo mal», porque no las reconoce en orden.",
+   "Va a clase, duerme y come con normalidad, y sigue entrenando.",
+   "Un amigo le dijo: «Bueno, era muy mayor, es ley de vida». Desde entonces no ha vuelto a hablarle del tema."
+  ],
+  "preguntas": [
+   [
+    "¿Está haciendo mal su duelo por no seguir las fases?",
+    "No. Las fases de Kübler-Ross describen reacciones posibles, no un orden obligado, y se formularon con enfermos terminales, no con personas en duelo."
+   ],
+   [
+    "¿Cómo explica el modelo del proceso dual que un día se ría y otro esté hundido?",
+    "Como una oscilación sana entre mirar a la pérdida y mirar a la vida. Reírse no es olvidar ni traicionar."
+   ],
+   [
+    "¿Hay algo que haga pensar en un duelo prolongado?",
+    "No: han pasado tres meses, el dolor va y viene y mantiene su vida diaria. Sería distinto si, pasados muchos meses, el dolor siguiera igual de intenso y le impidiera vivir."
+   ],
+   [
+    "¿Qué falló en la frase del amigo, y qué habría ayudado más?",
+    "Quitó importancia a la pérdida y cerró la conversación. Ayuda más preguntar por el abuelo, escuchar y estar: «¿Cómo eran esos domingos?»."
+   ]
+  ],
+  "pensar": "Epicuro decía que la muerte no es nada para nosotros, porque cuando ella está, nosotros ya no estamos. ¿Consuela eso a quien pierde a otra persona?",
+  "filosofia": [
+   [
+    "hf-helenismo",
+    3,
+    "El epicureísmo: no temer a la muerte"
+   ],
+   [
+    "hf-existencialismo",
+    2,
+    "Heidegger: el ser-para-la-muerte"
+   ]
+  ],
+  "rotulo": "Caso simulado"
+ },
+ {
+  "id": "combinada",
+  "tema": "psi-vida",
+  "titulo": "La combinada",
+  "resumen": "Caso escrito para el aula; no corresponde a ninguna persona real. Un joven de 18 años empezó a apostar en partidos de fútbol con sus amigos, «para darle emoción».",
+  "hechos": [
+   "Al principio apostaba dos o tres euros el fin de semana. Ahora apuesta casi a diario, y cantidades mayores, porque con poco «no siente nada».",
+   "Ganó una apuesta combinada de 300 euros en su segundo mes, y lo cuenta a menudo.",
+   "Cuando pierde, vuelve a apostar para recuperar lo perdido.",
+   "Ha pedido dinero a un amigo y ha mentido en casa sobre para qué era.",
+   "Se ha propuesto dejarlo tres veces. Lo máximo que ha aguantado son diez días, en los que estuvo inquieto y de mal humor.",
+   "Dice que no tiene un problema, porque «no es como una droga».",
+   "La aplicación le envía avisos con bonos cuando lleva unos días sin entrar."
+  ],
+  "preguntas": [
+   [
+    "¿Qué señales de adicción aparecen?",
+    "Tolerancia (necesita apostar más para sentir lo mismo), abstinencia (inquietud y mal humor al dejarlo), pérdida de control (intentos fallidos) y seguir a pesar del daño (deudas, mentiras)."
+   ],
+   [
+    "¿Qué programa de refuerzo mantiene la conducta, y qué papel tuvo el premio de 300 euros?",
+    "Refuerzo de razón variable: el premio llega de forma imprevisible, y es el que más cuesta extinguir. Un premio grande al principio deja una huella muy fuerte: recuerda la ganancia y olvida las pérdidas."
+   ],
+   [
+    "«No es como una droga». ¿Qué le contestarías?",
+    "El juego figura entre los trastornos adictivos en los manuales de diagnóstico: activa el mismo circuito de recompensa. Una conducta también puede enganchar."
+   ],
+   [
+    "¿Qué parte del problema no depende de su fuerza de voluntad?",
+    "El diseño de la aplicación: avisos, bonos, acceso inmediato a cualquier hora. Por eso ayuda cambiar la situación (borrar la aplicación, pedir la autoexclusión, que otra persona controle el dinero) y pedir ayuda especializada."
+   ]
+  ],
+  "pensar": "La empresa gana más cuanto menos control tiene él. ¿De quién es la responsabilidad: de quien apuesta o de quien diseña la aplicación para que no pueda parar?",
+  "filosofia": [
+   [
+    "fil-t5",
+    4,
+    "Las grandes éticas materiales: el incontinente de Aristóteles"
+   ],
+   [
+    "fil-t5",
+    2,
+    "La libertad, condición de la moral"
+   ]
+  ],
+  "rotulo": "Caso simulado"
  }
 ];
 const PUENTES_PSI_DATOS = {
@@ -1618,6 +1902,100 @@ const PUENTES_PSI_DATOS = {
    "sec": 2,
    "txt": "«Sapere aude»: Kant pide atreverse a pensar por uno mismo. Asch muestra lo difícil que es cuando todos dicen lo contrario."
   }
+ ],
+ "psi-afectividad": [
+  {
+   "k": "fil-t5",
+   "sec": 4,
+   "txt": "En 1.º estudiaste la amistad según Aristóteles: sus tres clases y por qué «sin amigos nadie elegiría vivir»."
+  },
+  {
+   "k": "fil-t2",
+   "sec": 4,
+   "txt": "El debate sobre qué es el amor: un mecanismo de la evolución, según la sociobiología, o lo que nos hizo humanos, según Maturana."
+  },
+  {
+   "k": "fil-t6",
+   "sec": 12,
+   "txt": "Feminismo y perspectiva de género: las olas del feminismo, de Wollstonecraft a Butler."
+  },
+  {
+   "k": "fil-t5",
+   "sec": 5,
+   "txt": "Kant: tratar a la persona siempre como un fin y nunca solo como un medio. Es el fondo ético del consentimiento."
+  },
+  {
+   "k": "fil-t5",
+   "sec": 11,
+   "txt": "La ética del cuidado: la moral pensada desde las relaciones y no solo desde las normas."
+  },
+  {
+   "k": "hf-platon",
+   "sec": 3,
+   "txt": "El amor (eros) en el Banquete: deseo de lo que no tenemos, que asciende del cuerpo bello a la Belleza."
+  },
+  {
+   "k": "hf-beauvoir",
+   "sec": 1,
+   "txt": "Simone de Beauvoir y «no se nace mujer: se llega a serlo», con su contexto y sus argumentos."
+  },
+  {
+   "k": "hf-beauvoir",
+   "sec": 2,
+   "txt": "Judith Butler: el género como algo que se hace al repetir normas, y no como algo que se es."
+  },
+  {
+   "k": "hf-siglo21",
+   "sec": 5,
+   "txt": "Género, cuerpo y construcción de las normas sociales en el debate actual."
+  }
+ ],
+ "psi-vida": [
+  {
+   "k": "fil-t2",
+   "sec": 8,
+   "txt": "El sentido de la existencia: Frankl y la voluntad de sentido, y Camus ante el absurdo. La filosofía se pregunta si la vida merece ser vivida, y responde."
+  },
+  {
+   "k": "fil-helenismo",
+   "sec": 1,
+   "txt": "Las escuelas helenísticas como terapias: cómo alcanzar la paz del alma y perder el miedo a la muerte."
+  },
+  {
+   "k": "fil-t5",
+   "sec": 4,
+   "txt": "El incontinente de Aristóteles: saber qué es lo mejor y no hacerlo. Es la pregunta filosófica que hay detrás de la adicción."
+  },
+  {
+   "k": "fil-t6",
+   "sec": 2,
+   "txt": "¿Somos violentos por naturaleza? Hobbes y Rousseau, frente a frente."
+  },
+  {
+   "k": "hf-helenismo",
+   "sec": 2,
+   "txt": "El estoicismo: distinguir lo que depende de nosotros de lo que no."
+  },
+  {
+   "k": "hf-helenismo",
+   "sec": 3,
+   "txt": "Epicuro y el miedo a la muerte: «cuando estamos, ella no está»."
+  },
+  {
+   "k": "hf-existencialismo",
+   "sec": 2,
+   "txt": "Heidegger: el ser-para-la-muerte, o cómo saberse mortal cambia la manera de vivir."
+  },
+  {
+   "k": "hf-existencialismo",
+   "sec": 4,
+   "txt": "Camus: el absurdo y la rebelión. Su respuesta es vivir."
+  },
+  {
+   "k": "hf-siglo21",
+   "sec": 3,
+   "txt": "Byung-Chul Han y la sociedad del rendimiento: la filosofía que hay detrás del cansancio y del burnout."
+  }
  ]
 };
 const PSI_EXTERNOS_DATOS = {
@@ -1939,17 +2317,77 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "El proyecto ilustrado: de la minoría de edad al espacio público",
   "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-ilustracion/2"
  },
- "fil-t2/5": {
-  "subject": "fil",
-  "tema": "¿Qué es el ser humano?",
-  "sec": "Cultura, identidad y diversidad",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web/#teoria/fil-t2/5"
- },
  "fil-t6/12": {
   "subject": "fil",
   "tema": "La vida en sociedad (Filosofía política)",
   "sec": "Feminismo y perspectiva de género",
   "url": "https://mikagiuri.github.io/aula-de-filosofia-web/#teoria/fil-t6/12"
+ },
+ "fil-t5/5": {
+  "subject": "fil",
+  "tema": "Las preguntas de la ética",
+  "sec": "La ética formal de Kant",
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web/#teoria/fil-t5/5"
+ },
+ "fil-t5/11": {
+  "subject": "fil",
+  "tema": "Las preguntas de la ética",
+  "sec": "Ética del cuidado y ética aplicada hoy",
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web/#teoria/fil-t5/11"
+ },
+ "hf-beauvoir/1": {
+  "subject": "hf",
+  "tema": "El feminismo contemporáneo: Simone de Beauvoir",
+  "sec": "Simone de Beauvoir",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-beauvoir/1"
+ },
+ "hf-beauvoir/2": {
+  "subject": "hf",
+  "tema": "El feminismo contemporáneo: Simone de Beauvoir",
+  "sec": "Judith Butler: la performatividad del género",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-beauvoir/2"
+ },
+ "hf-siglo21/5": {
+  "subject": "hf",
+  "tema": "La sociedad actual: retos del siglo XXI",
+  "sec": "Género, cuerpo y construcción de las normas sociales",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-siglo21/5"
+ },
+ "fil-t6/2": {
+  "subject": "fil",
+  "tema": "La vida en sociedad (Filosofía política)",
+  "sec": "¿Por qué existe el Estado? Naturaleza frente a pacto",
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web/#teoria/fil-t6/2"
+ },
+ "hf-helenismo/3": {
+  "subject": "hf",
+  "tema": "El helenismo: cinismo, estoicismo, epicureísmo y escepticismo",
+  "sec": "El epicureísmo: el placer y la ausencia de dolor",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-helenismo/3"
+ },
+ "hf-existencialismo/2": {
+  "subject": "hf",
+  "tema": "El existencialismo: Heidegger, Sartre y la filosofía española",
+  "sec": "Heidegger: el Dasein y el ser-para-la-muerte",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-existencialismo/2"
+ },
+ "hf-existencialismo/4": {
+  "subject": "hf",
+  "tema": "El existencialismo: Heidegger, Sartre y la filosofía española",
+  "sec": "Camus: el absurdo y la rebelión",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-existencialismo/4"
+ },
+ "hf-siglo21/3": {
+  "subject": "hf",
+  "tema": "La sociedad actual: retos del siglo XXI",
+  "sec": "Poder, información y rendimiento",
+  "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-siglo21/3"
+ },
+ "fil-t2/5": {
+  "subject": "fil",
+  "tema": "¿Qué es el ser humano?",
+  "sec": "Cultura, identidad y diversidad",
+  "url": "https://mikagiuri.github.io/aula-de-filosofia-web/#teoria/fil-t2/5"
  },
  "fil-conciencia-espejo/5": {
   "subject": "fil",
@@ -1969,23 +2407,11 @@ const PSI_EXTERNOS_DATOS = {
   "sec": "Antropología: el ser humano, parte de la naturaleza",
   "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-spinoza-sistema/7"
  },
- "fil-t5/5": {
-  "subject": "fil",
-  "tema": "Las preguntas de la ética",
-  "sec": "La ética formal de Kant",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web/#teoria/fil-t5/5"
- },
  "hf-etica/3": {
   "subject": "hf",
   "tema": "La ética clásica: intelectualismo, virtudes y eudaimonía",
   "sec": "Aristóteles: la eudaimonía como bien supremo",
   "url": "https://mikagiuri.github.io/historia-filosofia-web/#teoria/hf-etica/3"
- },
- "fil-t5/11": {
-  "subject": "fil",
-  "tema": "Las preguntas de la ética",
-  "sec": "Ética del cuidado y ética aplicada hoy",
-  "url": "https://mikagiuri.github.io/aula-de-filosofia-web/#teoria/fil-t5/11"
  },
  "hf-kant/3": {
   "subject": "hf",

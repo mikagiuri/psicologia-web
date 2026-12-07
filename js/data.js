@@ -5,7 +5,7 @@ const SUBJECTS = {
   "name": "Psicología",
   "kick": "2.º de Bachillerato",
   "color": "var(--psi)",
-  "intro": "La asignatura de <strong>Psicología de 2.º de Bachillerato</strong>: nueve temas de teoría con sus tarjetas y cuestionarios, los experimentos clásicos, casos clínicos para razonar y puentes hacia lo que estudias en Filosofía. Se irá ampliando.",
+  "intro": "La asignatura de <strong>Psicología de 2.º de Bachillerato</strong>: once temas de teoría con sus tarjetas y cuestionarios, los experimentos clásicos, casos clínicos para razonar y puentes hacia lo que estudias en Filosofía. Se irá ampliando.",
   "mats": [],
   "tools": [
    [
@@ -355,6 +355,21 @@ const DECKS = {
     "🍸",
     "Efecto cóctel",
     "Seguimos una conversación entre ruido, pero oímos nuestro nombre en otra (Cherry, 1953): el filtro de la atención no es total."
+   ],
+   [
+    "🧩",
+    "Agnosia",
+    "Ver sin reconocer: la visión funciona, pero la persona no sabe qué objeto tiene delante."
+   ],
+   [
+    "🙂",
+    "Prosopagnosia",
+    "Incapacidad para reconocer las caras, incluso las de la familia."
+   ],
+   [
+    "🎯",
+    "TDAH",
+    "Trastorno que empieza en la infancia: dificultad para mantener la atención, exceso de actividad e impulsividad, en varios ámbitos."
    ]
   ]
  },
@@ -858,6 +873,16 @@ const DECKS = {
     "↔️",
     "Conflictos de Lewin",
     "Atracción-atracción, evitación-evitación y atracción-evitación."
+   ],
+   [
+    "💪",
+    "Relajación muscular progresiva",
+    "Jacobson: tensar y soltar los músculos por grupos para aprender a deshacer la tensión."
+   ],
+   [
+    "🧘",
+    "Atención plena (mindfulness)",
+    "Prestar atención al momento presente, a propósito y sin juzgar (Kabat-Zinn, 1979). Ayuda de forma moderada; no es un remedio para todo."
    ]
   ]
  },
@@ -995,6 +1020,11 @@ const DECKS = {
     "💬",
     "¿Funciona la terapia?",
     "Smith y Glass (1977): la persona media que recibe terapia acaba mejor que tres de cada cuatro que no la reciben."
+   ],
+   [
+    "🎢",
+    "Trastorno bipolar",
+    "Alternan episodios de depresión y de manía (euforia, poco sueño, conductas de riesgo), que duran días o semanas."
    ]
   ]
  },
@@ -1107,6 +1137,285 @@ const DECKS = {
     "📝",
     "Consentimiento informado",
     "Aceptar libremente participar en una investigación sabiendo en qué consiste, con derecho a retirarse."
+   ],
+   [
+    "🏫",
+    "Socialización",
+    "Proceso por el que interiorizamos normas, valores y papeles: primaria (familia) y secundaria (escuela, amigos, medios)."
+   ],
+   [
+    "🌏",
+    "Yo independiente e interdependiente",
+    "Markus y Kitayama (1991): entenderse por los propios rasgos o por las relaciones, según la cultura."
+   ],
+   [
+    "🌍",
+    "Muestras WEIRD",
+    "Henrich (2010): casi toda la psicología se ha hecho con personas de sociedades occidentales, ricas y con estudios."
+   ],
+   [
+    "🎭",
+    "Amenaza del estereotipo",
+    "Temer confirmar un estereotipo negativo puede bajar el rendimiento (Steele y Aronson, 1995). Su tamaño se discute."
+   ]
+  ]
+ },
+ "psi-afectividad": {
+  "name": "Afectividad, vínculos y sexualidad",
+  "subject": "psi",
+  "orden": 10,
+  "cards": [
+   [
+    "🪞",
+    "Autoconcepto",
+    "La idea que una persona tiene de sí misma: cómo se describe."
+   ],
+   [
+    "⚖️",
+    "Autoestima",
+    "La valoración que una persona hace de sí misma. El autoconcepto describe; la autoestima juzga."
+   ],
+   [
+    "➗",
+    "Fórmula de James",
+    "Autoestima = éxitos / pretensiones (1890). Sube logrando más o pretendiendo menos."
+   ],
+   [
+    "📱",
+    "Comparación social",
+    "Valorarnos midiéndonos con los demás (Festinger, 1954). Las redes la multiplican."
+   ],
+   [
+    "🤝",
+    "Autocompasión",
+    "Tratarse con amabilidad cuando algo sale mal, como a un amigo (Neff, 2003)."
+   ],
+   [
+    "🏝️",
+    "Base segura",
+    "La figura de apego desde la que el niño se atreve a explorar (Bowlby)."
+   ],
+   [
+    "🚪",
+    "Situación extraña",
+    "Prueba de Ainsworth: la madre sale y vuelve, y se observa la reacción del niño."
+   ],
+   [
+    "🧸",
+    "Tipos de apego",
+    "Seguro, evitativo y ambivalente (Ainsworth); después se añadió el desorganizado."
+   ],
+   [
+    "💑",
+    "Apego adulto",
+    "Hazan y Shaver (1987): el amor de pareja es también un proceso de apego."
+   ],
+   [
+    "🏘️",
+    "Proximidad",
+    "Nos hacemos amigos sobre todo de quien tenemos cerca (Festinger, Schachter y Back, 1950)."
+   ],
+   [
+    "🔁",
+    "Efecto de mera exposición",
+    "Lo que vemos muchas veces nos gusta más (Zajonc, 1968)."
+   ],
+   [
+    "🔺",
+    "Teoría triangular del amor",
+    "Sternberg (1986): intimidad, pasión y compromiso."
+   ],
+   [
+    "🌹",
+    "Amor romántico (Sternberg)",
+    "Intimidad y pasión, sin compromiso."
+   ],
+   [
+    "🍊",
+    "Mito de la media naranja",
+    "Creer que hay una sola persona destinada a cada uno. Viene del discurso de Aristófanes en el Banquete de Platón."
+   ],
+   [
+    "🎨",
+    "El arte de amar",
+    "Fromm (1956): amar se aprende. Cuidado, responsabilidad, respeto y conocimiento."
+   ],
+   [
+    "⛓️",
+    "Dependencia afectiva",
+    "Necesidad extrema de la otra persona, con miedo intenso a perderla."
+   ],
+   [
+    "💡",
+    "Luz de gas",
+    "Negar lo ocurrido hasta que la otra persona duda de su memoria y de su juicio."
+   ],
+   [
+    "🔄",
+    "Ciclo de la violencia",
+    "Walker (1979): tensión, agresión y arrepentimiento, que se repiten."
+   ],
+   [
+    "✅",
+    "Consentimiento",
+    "Acuerdo libre, consciente, concreto y reversible. El silencio no es un sí."
+   ],
+   [
+    "🧬",
+    "Sexo y género",
+    "Sexo: características biológicas. Género: lo que cada sociedad espera de hombres y mujeres."
+   ],
+   [
+    "🧭",
+    "Orientación e identidad",
+    "Orientación: hacia quién se siente atracción. Identidad de género: vivencia interna de ser hombre, mujer u otra identidad."
+   ],
+   [
+    "📋",
+    "Estudio de Hooker",
+    "1957: expertos no distinguieron a hombres homosexuales de heterosexuales por su ajuste psicológico."
+   ],
+   [
+    "🌧️",
+    "Estrés de minorías",
+    "Desgaste añadido que causa vivir con discriminación (Meyer, 2003)."
+   ]
+  ]
+ },
+ "psi-vida": {
+  "name": "La psicología en la vida",
+  "subject": "psi",
+  "orden": 11,
+  "cards": [
+   [
+    "⚡",
+    "Modelo de vulnerabilidad-estrés",
+    "El trastorno aparece cuando el estrés supera lo que la vulnerabilidad de la persona permite soportar (Zubin y Spring, 1977)."
+   ],
+   [
+    "🛡️",
+    "Factores de protección",
+    "Lo que reduce la probabilidad de un problema: vínculos, descanso, sentirse capaz, proyectos."
+   ],
+   [
+    "🌱",
+    "Resiliencia",
+    "Capacidad de salir adelante a pesar de la adversidad."
+   ],
+   [
+    "🏝️",
+    "Estudio de Kauai",
+    "Werner siguió 40 años a 698 niños: un tercio de los de alto riesgo salió adelante, casi siempre con un adulto que creyó en ellos."
+   ],
+   [
+    "✨",
+    "«Magia corriente»",
+    "Masten (2001): la resiliencia nace de recursos comunes, no de dones extraordinarios."
+   ],
+   [
+    "🕯️",
+    "Duelo",
+    "Reacción normal a una pérdida importante. No es un trastorno."
+   ],
+   [
+    "5️⃣",
+    "Fases de Kübler-Ross",
+    "Negación, ira, negociación, depresión y aceptación (1969). No son un orden obligado."
+   ],
+   [
+    "📝",
+    "Tareas de Worden",
+    "Aceptar la pérdida, vivir el dolor, adaptarse al mundo sin la persona y seguir unido a ella mientras se vive."
+   ],
+   [
+    "↔️",
+    "Proceso dual",
+    "En el duelo se oscila entre mirar a la pérdida y mirar a la vida (Stroebe y Schut, 1999)."
+   ],
+   [
+    "⏳",
+    "Duelo prolongado",
+    "Dolor que sigue igual de intenso pasados muchos meses y no deja vivir. Conviene tratarlo."
+   ],
+   [
+    "🪤",
+    "Adicción",
+    "Consumo o conducta que no se logra controlar y que se mantiene pese al daño."
+   ],
+   [
+    "📈",
+    "Tolerancia",
+    "Hace falta cada vez más para lograr el mismo efecto."
+   ],
+   [
+    "😰",
+    "Síndrome de abstinencia",
+    "Malestar físico o psíquico cuando falta la sustancia o la conducta."
+   ],
+   [
+    "🧪",
+    "Tipos de drogas",
+    "Depresoras (alcohol), estimulantes (nicotina, cocaína) y perturbadoras (cannabis, LSD)."
+   ],
+   [
+    "🎯",
+    "Circuito de recompensa",
+    "Sistema cerebral que nos hace repetir lo placentero (Olds y Milner, 1954). Las drogas lo activan en exceso."
+   ],
+   [
+    "🎰",
+    "Razón variable y juego",
+    "El premio llega de forma imprevisible: el refuerzo que más cuesta extinguir. Así funcionan las tragaperras."
+   ],
+   [
+    "🐀",
+    "El parque de las ratas",
+    "Alexander: las ratas con compañía y espacio bebieron mucha menos morfina que las aisladas."
+   ],
+   [
+    "🚫",
+    "Acoso escolar",
+    "Olweus: intención de dañar, repetición y desequilibrio de fuerzas."
+   ],
+   [
+    "👀",
+    "Los papeles en el acoso",
+    "Salmivalli (1996): agresor, ayudantes, quienes ríen, quienes callan, defensores y víctima."
+   ],
+   [
+    "😤",
+    "Frustración-agresión",
+    "Dollard (1939): la agresión nace de la frustración."
+   ],
+   [
+    "🕊️",
+    "Declaración de Sevilla",
+    "1986: es científicamente incorrecto decir que la violencia está programada en la naturaleza humana."
+   ],
+   [
+    "☎️",
+    "024",
+    "Línea de atención a la conducta suicida: gratis, confidencial, 24 horas. En peligro inmediato, 112."
+   ],
+   [
+    "🗣️",
+    "Hablar del suicidio",
+    "Preguntar con calma no aumenta el riesgo. Toda mención se toma en serio."
+   ],
+   [
+    "🔥",
+    "Burnout",
+    "Agotamiento emocional, trato distante y sensación de ineficacia por el trabajo (Maslach)."
+   ],
+   [
+    "🎛️",
+    "Demanda y control",
+    "Karasek (1979): desgasta más el trabajo que exige mucho y deja poco margen de decisión."
+   ],
+   [
+    "🧩",
+    "Plan «si…, entonces…»",
+    "Decidir de antemano cuándo y dónde se hará algo aumenta la probabilidad de hacerlo (Gollwitzer, 1999)."
    ]
   ]
  }
@@ -2657,6 +2966,350 @@ const QUIZZES = {
     ],
     "a": 1,
     "fb": "El engaño solo se admite si es imprescindible, con revisión de un comité de ética y una explicación completa al terminar."
+   }
+  ]
+ },
+ "psi-afectividad": {
+  "name": "Afectividad, vínculos y sexualidad",
+  "subject": "psi",
+  "orden": 10,
+  "items": [
+   {
+    "q": "Según la fórmula de William James, ¿de qué dos maneras puede subir la autoestima?",
+    "o": [
+     "Recibiendo más elogios o comparándose menos",
+     "Durmiendo más o estudiando menos",
+     "Logrando más o pretendiendo menos",
+     "Teniendo más amigos o más dinero"
+    ],
+    "a": 2,
+    "fb": "Autoestima = éxitos / pretensiones: sube si aumentan los logros o si bajan las exigencias."
+   },
+   {
+    "q": "¿Qué concluyó la revisión de Baumeister y sus colegas (2003) sobre la autoestima?",
+    "o": [
+     "Que es sobre todo un resultado de que las cosas vayan bien, no su causa",
+     "Que subirla mejora las notas",
+     "Que no existe",
+     "Que depende solo de los genes"
+    ],
+    "a": 0,
+    "fb": "La autoestima alta sigue al buen rendimiento más que producirlo. Elogiar sin motivo no hace aprender más."
+   },
+   {
+    "q": "En la situación extraña, un niño protesta cuando su madre sale, se calma pronto cuando vuelve y sigue jugando. ¿Qué apego muestra?",
+    "o": [
+     "Evitativo",
+     "Ambivalente",
+     "Desorganizado",
+     "Seguro"
+    ],
+    "a": 3,
+    "fb": "El apego seguro usa a la figura de apego como base segura: la echa de menos, se consuela con ella y vuelve a explorar."
+   },
+   {
+    "q": "¿Qué propusieron Hazan y Shaver en 1987?",
+    "o": [
+     "Que el apego infantil determina la vida adulta sin remedio",
+     "Que el amor de pareja es también un proceso de apego",
+     "Que el amor tiene tres componentes",
+     "Que la amistad depende de la distancia entre puertas"
+    ],
+    "a": 1,
+    "fb": "Los adultos se parecen en sus relaciones a los patrones de apego, aunque el apego infantil no es un destino."
+   },
+   {
+    "q": "Festinger, Schachter y Back (1950) vieron que las amistades en una residencia dependían sobre todo de…",
+    "o": [
+     "La semejanza de ideas",
+     "La distancia entre las puertas",
+     "El atractivo físico",
+     "La edad"
+    ],
+    "a": 1,
+    "fb": "Es el efecto de la proximidad: tratamos más a quien tenemos cerca, y lo familiar nos gusta más."
+   },
+   {
+    "q": "Una pareja lleva treinta años junta: se lo cuentan todo y siguen decididos a estar juntos, pero ya no sienten deseo. Según Sternberg, es…",
+    "o": [
+     "Amor romántico",
+     "Amor fatuo",
+     "Encaprichamiento",
+     "Amor de compañeros"
+    ],
+    "a": 3,
+    "fb": "Intimidad y compromiso, sin pasión: amor de compañeros."
+   },
+   {
+    "q": "«Si tiene celos, es que me quiere». ¿Qué es esta frase?",
+    "o": [
+     "Un mito del amor romántico",
+     "Un hallazgo de la psicología del apego",
+     "Una ley de la Gestalt",
+     "La definición de intimidad de Sternberg"
+    ],
+    "a": 0,
+    "fb": "Los celos indican miedo o deseo de control, no cantidad de amor."
+   },
+   {
+    "q": "¿De dónde viene la imagen de la «media naranja»?",
+    "o": [
+     "De El arte de amar, de Fromm",
+     "De la Ética a Nicómaco",
+     "Del discurso de Aristófanes en el Banquete de Platón",
+     "De los informes Kinsey"
+    ],
+    "a": 2,
+    "fb": "Aristófanes cuenta que los humanos eran dobles, que Zeus los partió y que cada mitad busca la suya."
+   },
+   {
+    "q": "Alguien niega una y otra vez lo que ha hecho («eso no pasó, te lo inventas») hasta que su pareja duda de su propia memoria. ¿Cómo se llama?",
+    "o": [
+     "Disonancia cognitiva",
+     "Luz de gas",
+     "Efecto de mera exposición",
+     "Apego evitativo"
+    ],
+    "a": 1,
+    "fb": "Es una forma de maltrato psicológico. El nombre viene de una obra de teatro de 1938."
+   },
+   {
+    "q": "¿Por qué el ciclo de la violencia de Walker hace tan difícil dejar una relación de maltrato?",
+    "o": [
+     "Porque la víctima no se da cuenta de nada",
+     "Porque la agresión es siempre leve",
+     "Porque la fase de arrepentimiento alimenta la esperanza de que todo cambie",
+     "Porque solo ocurre una vez"
+    ],
+    "a": 2,
+    "fb": "Tras la agresión llegan las promesas y el cariño. Funciona como un refuerzo intermitente."
+   },
+   {
+    "q": "¿Cuál de estas situaciones NO es un consentimiento válido?",
+    "o": [
+     "No decir nada y no resistirse",
+     "Decir que sí con ganas",
+     "Decir que sí y después cambiar de opinión y decirlo",
+     "Decir que sí a una cosa y que no a otra"
+    ],
+    "a": 0,
+    "fb": "El silencio o la falta de resistencia no son un sí. El consentimiento es libre, consciente, concreto y reversible."
+   },
+   {
+    "q": "¿Qué diferencia hay entre orientación sexual e identidad de género?",
+    "o": [
+     "Ninguna",
+     "La orientación es biológica y la identidad, una moda",
+     "La identidad se elige y la orientación se aprende",
+     "La orientación es hacia quién se siente atracción; la identidad, la vivencia de ser hombre, mujer u otra identidad"
+    ],
+    "a": 3,
+    "fb": "Son cosas distintas: una persona trans puede ser heterosexual, homosexual o bisexual, igual que una persona cis."
+   },
+   {
+    "q": "¿Qué mostró el estudio de Evelyn Hooker (1957)?",
+    "o": [
+     "Que la homosexualidad es un trastorno",
+     "Que el apego seguro es el más frecuente",
+     "Que expertos no sabían distinguir a hombres homosexuales de heterosexuales por su ajuste psicológico",
+     "Que el amor tiene tres componentes"
+    ],
+    "a": 2,
+    "fb": "No había diferencias de ajuste. La Asociación Estadounidense de Psiquiatría retiró la homosexualidad de su manual en 1973."
+   },
+   {
+    "q": "Según el concepto de estrés de minorías (Meyer), el mayor malestar de las personas LGTBI se debe…",
+    "o": [
+     "A su orientación o identidad",
+     "Al rechazo y la discriminación que sufren",
+     "A la falta de autoestima de nacimiento",
+     "A que consumen más drogas"
+    ],
+    "a": 1,
+    "fb": "No daña la orientación ni la identidad, sino el trato que se recibe."
+   },
+   {
+    "q": "«No se nace mujer: se llega a serlo». ¿De quién es la frase y qué distingue?",
+    "o": [
+     "De Butler; distingue amor y amistad",
+     "De Fromm; distingue amar y depender",
+     "De Ainsworth; distingue apego seguro e inseguro",
+     "De Beauvoir; distingue lo biológico de lo que la sociedad entiende por ser mujer"
+    ],
+    "a": 3,
+    "fb": "El segundo sexo (1949): lo que se espera de una mujer no viene dado por la biología."
+   }
+  ]
+ },
+ "psi-vida": {
+  "name": "La psicología en la vida",
+  "subject": "psi",
+  "orden": 11,
+  "items": [
+   {
+    "q": "Dos hermanos viven la misma situación difícil y solo uno desarrolla un trastorno. ¿Cómo lo explica el modelo de vulnerabilidad-estrés?",
+    "o": [
+     "Uno tiene menos fuerza de voluntad",
+     "El trastorno es solo genético",
+     "Cada uno tiene una vulnerabilidad distinta, y el trastorno aparece cuando el estrés la supera",
+     "El ambiente lo decide todo"
+    ],
+    "a": 2,
+    "fb": "Ni todo biología ni todo ambiente: cuenta la combinación."
+   },
+   {
+    "q": "¿Qué tenían en común los niños resilientes del estudio de Kauai (Werner)?",
+    "o": [
+     "Un vínculo estrecho con al menos un adulto que los cuidó y creyó en ellos",
+     "Un cociente intelectual muy alto",
+     "Familias ricas",
+     "No haber sufrido ninguna adversidad"
+    ],
+    "a": 0,
+    "fb": "Una abuela, un hermano mayor, una maestra: bastaba una persona."
+   },
+   {
+    "q": "¿Qué quiso decir Ann Masten con «magia corriente»?",
+    "o": [
+     "Que la resiliencia es un don raro",
+     "Que el duelo se cura solo",
+     "Que las drogas enganchan a todos por igual",
+     "Que la resiliencia nace de recursos comunes: vínculos, escuela, confianza"
+    ],
+    "a": 3,
+    "fb": "No es cosa de personas extraordinarias, ni consiste en aguantar en silencio."
+   },
+   {
+    "q": "¿A partir de qué describió Kübler-Ross sus cinco fases?",
+    "o": [
+     "De encuestas a personas en duelo",
+     "De entrevistas con enfermos que iban a morir",
+     "De experimentos con animales",
+     "De su propia experiencia"
+    ],
+    "a": 1,
+    "fb": "Por eso, y porque no se ha confirmado que se sigan en orden, no son un camino obligado para quien está en duelo."
+   },
+   {
+    "q": "Una chica cuya abuela murió hace dos meses pasa una tarde riéndose con sus amigas y después se siente culpable. Según el modelo del proceso dual…",
+    "o": [
+     "Está negando la pérdida",
+     "Oscilar entre la pérdida y la vida es sano",
+     "Ha terminado el duelo",
+     "Tiene un duelo prolongado"
+    ],
+    "a": 1,
+    "fb": "Stroebe y Schut: nadie puede ni debe estar todo el tiempo mirando a la pérdida."
+   },
+   {
+    "q": "¿Cuál de estas frases ayuda más a alguien que está de duelo?",
+    "o": [
+     "«Tienes que ser fuerte»",
+     "«Ya pasará»",
+     "«Es ley de vida»",
+     "«Estoy aquí. ¿Te acompaño a casa?»"
+    ],
+    "a": 3,
+    "fb": "Ayuda estar, escuchar y ofrecer cosas concretas; no las frases que quitan importancia."
+   },
+   {
+    "q": "Alguien necesita beber cada vez más para notar el mismo efecto. ¿Qué señal de adicción es?",
+    "o": [
+     "Tolerancia",
+     "Abstinencia",
+     "Pérdida de control",
+     "Recaída"
+    ],
+    "a": 0,
+    "fb": "La tolerancia es la necesidad de aumentar la dosis; la abstinencia, el malestar cuando falta."
+   },
+   {
+    "q": "¿A qué grupo de drogas pertenece el alcohol?",
+    "o": [
+     "Estimulantes",
+     "Perturbadoras",
+     "Depresoras",
+     "Ninguno: no es una droga"
+    ],
+    "a": 2,
+    "fb": "Frena la actividad del sistema nervioso. Que sea legal no lo hace inofensivo."
+   },
+   {
+    "q": "¿Por qué enganchan tanto las máquinas tragaperras y las apuestas?",
+    "o": [
+     "Porque siempre se gana",
+     "Porque el premio llega de forma imprevisible: refuerzo de razón variable",
+     "Porque castigan al que pierde",
+     "Por el efecto de mera exposición"
+    ],
+    "a": 1,
+    "fb": "Es el programa de refuerzo que más cuesta extinguir, como viste con Skinner."
+   },
+   {
+    "q": "¿Qué sugiere el experimento del parque de las ratas (Alexander)?",
+    "o": [
+     "Que la morfina no engancha",
+     "Que las ratas no sienten placer",
+     "Que el aislamiento y la falta de alternativas pesan en la adicción",
+     "Que la adicción es solo genética"
+    ],
+    "a": 2,
+    "fb": "Las ratas con compañía y espacio consumieron mucho menos. No todas las repeticiones han dado lo mismo."
+   },
+   {
+    "q": "Según Olweus, ¿qué tres rasgos definen el acoso escolar?",
+    "o": [
+     "Intención de dañar, repetición y desequilibrio de fuerzas",
+     "Violencia física, insultos y robo",
+     "Que ocurra en clase, en el patio y en las redes",
+     "Agresor, víctima y testigo"
+    ],
+    "a": 0,
+    "fb": "Una pelea aislada entre iguales no es acoso."
+   },
+   {
+    "q": "¿Qué afirma la Declaración de Sevilla sobre la violencia (1986)?",
+    "o": [
+     "Que la guerra es inevitable",
+     "Que la agresión nace siempre de la frustración",
+     "Que solo los hombres son violentos",
+     "Que es científicamente incorrecto decir que la violencia está programada en la naturaleza humana"
+    ],
+    "a": 3,
+    "fb": "Tenemos capacidad para la violencia y para la cooperación; cuál se desarrolla depende mucho de lo aprendido."
+   },
+   {
+    "q": "Un amigo te dice que a veces piensa en quitarse la vida y te pide que no se lo cuentes a nadie. ¿Qué es lo más adecuado?",
+    "o": [
+     "Guardar el secreto: lo ha pedido",
+     "Cambiar de tema para no darle ideas",
+     "Escucharle, tomarle en serio, no prometer el secreto y acompañarle a pedir ayuda",
+     "Decirle que eso son tonterías"
+    ],
+    "a": 2,
+    "fb": "Preguntar y escuchar no aumenta el riesgo. El 024 atiende gratis a cualquier hora; en peligro inmediato, el 112."
+   },
+   {
+    "q": "Según Karasek, ¿qué trabajo desgasta más?",
+    "o": [
+     "El que exige poco",
+     "El que exige mucho y deja poco margen para decidir",
+     "El que da mucha autonomía",
+     "El que se hace en equipo"
+    ],
+    "a": 1,
+    "fb": "Mucha demanda y poco control. El control protege."
+   },
+   {
+    "q": "¿Cuál de estos propósitos tiene más probabilidades de cumplirse, según Gollwitzer?",
+    "o": [
+     "«Voy a estudiar más»",
+     "«Este curso me organizo»",
+     "«Tengo que tener más fuerza de voluntad»",
+     "«Si son las cinco, entonces me siento a hacer cuatro problemas»"
+    ],
+    "a": 3,
+    "fb": "Un plan «si…, entonces…» con una meta concreta ahorra decidir cada vez."
    }
   ]
  }
