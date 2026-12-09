@@ -1193,7 +1193,7 @@ const DECKS = {
    [
     "🏝️",
     "Base segura",
-    "La figura de apego desde la que el niño se atreve a explorar (Bowlby)."
+    "La figura de apego desde la que el niño se atreve a explorar (Ainsworth y Bowlby)."
    ],
    [
     "🚪",
