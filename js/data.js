@@ -1024,7 +1024,7 @@ const DECKS = {
    [
     "🎢",
     "Trastorno bipolar",
-    "Alternan episodios de depresión y de manía (euforia, poco sueño, conductas de riesgo), que duran días o semanas."
+    "Alternan episodios de depresión y de manía (euforia, poco sueño, conductas de riesgo), que duran semanas, a veces meses."
    ]
   ]
  },
@@ -1390,7 +1390,7 @@ const DECKS = {
    [
     "🕊️",
     "Declaración de Sevilla",
-    "1986: es científicamente incorrecto decir que la violencia está programada en la naturaleza humana."
+    "1986: no tiene base científica decir que la violencia está programada en la naturaleza humana."
    ],
    [
     "☎️",
@@ -2988,7 +2988,7 @@ const QUIZZES = {
    {
     "q": "¿Qué concluyó la revisión de Baumeister y sus colegas (2003) sobre la autoestima?",
     "o": [
-     "Que es sobre todo un resultado de que las cosas vayan bien, no su causa",
+     "Que es en parte un resultado de que las cosas vayan bien, más que su causa",
      "Que subirla mejora las notas",
      "Que no existe",
      "Que depende solo de los genes"
@@ -3115,7 +3115,7 @@ const QUIZZES = {
      "Que el amor tiene tres componentes"
     ],
     "a": 2,
-    "fb": "No había diferencias de ajuste. La Asociación Estadounidense de Psiquiatría retiró la homosexualidad de su manual en 1973."
+    "fb": "No había diferencias de ajuste. La Asociación Estadounidense de Psiquiatría decidió retirar la homosexualidad de su manual en 1973."
    },
    {
     "q": "Según el concepto de estrés de minorías (Meyer), el mayor malestar de las personas LGTBI se debe…",
@@ -3273,7 +3273,7 @@ const QUIZZES = {
      "Que la guerra es inevitable",
      "Que la agresión nace siempre de la frustración",
      "Que solo los hombres son violentos",
-     "Que es científicamente incorrecto decir que la violencia está programada en la naturaleza humana"
+     "Que no tiene base científica decir que la violencia está programada en la naturaleza humana"
     ],
     "a": 3,
     "fb": "Tenemos capacidad para la violencia y para la cooperación; cuál se desarrolla depende mucho de lo aprendido."

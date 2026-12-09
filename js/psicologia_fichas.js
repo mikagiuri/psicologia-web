@@ -796,9 +796,9 @@ const EXPERIMENTOS = [
   "quien": "Bruce Alexander y colaboradores, Universidad Simon Fraser (Canadá), 1978-1981",
   "pregunta": "¿Engancha la droga por sí sola, o depende de cómo se vive?",
   "montaje": "En los experimentos clásicos, una rata sola en una jaula pequeña podía tomar una droga apretando una palanca, y la tomaba sin parar. Alexander sospechó que la jaula tenía algo que ver. Construyó un recinto amplio, con serrín, ruedas, escondites y entre dieciséis y veinte ratas de los dos sexos: el «parque de las ratas». Comparó cuánta agua con morfina, endulzada para tapar el sabor amargo, bebían las ratas del parque y las que vivían solas en jaulas corrientes.",
-  "resultado": "Las ratas aisladas bebieron mucha más agua con morfina que las del parque, que casi siempre prefirieron el agua sola. Incluso ratas que llevaban semanas obligadas a tomar morfina redujeron el consumo al pasar al parque.",
-  "interpretacion": "Para Alexander, la adicción no se explica solo por la química de la sustancia: el aislamiento, el aburrimiento y la falta de alternativas empujan a consumir. Un dato de la misma época apunta en esa dirección: según los estudios de Lee Robins, muchos soldados estadounidenses consumieron heroína en la guerra de Vietnam, y la gran mayoría la dejó al volver a casa.",
-  "criticas": "Las principales revistas rechazaron el estudio, y no todos los intentos de repetirlo han dado el mismo resultado: en alguno no hubo diferencias entre los grupos. El sabor de la morfina y la estirpe de las ratas pueden haber influido. Hoy se acepta una versión moderada: el entorno pesa, pero la sustancia también, y hay drogas que enganchan aunque se viva bien. El experimento se ha contado a menudo con más seguridad de la que permiten sus datos.",
+  "resultado": "Las ratas aisladas bebieron mucha más agua con morfina que las del parque, que casi siempre prefirieron el agua sola. Incluso tras 57 días con morfina como única bebida, las ratas del parque eligieron sobre todo el agua sola cuando pudieron elegir.",
+  "interpretacion": "Para Alexander, la adicción no se explica solo por la química de la sustancia: el aislamiento, el aburrimiento y la falta de alternativas empujan a consumir. Un dato de la misma época apunta en esa dirección: según los estudios de Lee Robins, muchos soldados estadounidenses consumieron heroína en la guerra de Vietnam, y la gran mayoría no volvió a ser adicta al regresar a casa.",
+  "criticas": "Las principales revistas rechazaron el estudio, y no todos los intentos de repetirlo han dado el mismo resultado: en alguno no hubo diferencias entre los grupos. La estirpe de las ratas puede haber influido. Hoy se acepta una versión moderada: el entorno pesa, pero la sustancia también, y hay drogas que enganchan aunque se viva bien. El experimento se ha contado a menudo con más seguridad de la que permiten sus datos.",
   "filosofia": [
    [
     "fil-t5",
@@ -1446,7 +1446,7 @@ const CASOS_CLINICOS = [
   "preguntas": [
    [
     "¿Está haciendo mal su duelo por no seguir las fases?",
-    "No. Las fases de Kübler-Ross describen reacciones posibles, no un orden obligado, y se formularon con enfermos terminales, no con personas en duelo."
+    "No. Las fases de Kübler-Ross describen reacciones posibles, no un orden obligado, y se formularon a partir de entrevistas con enfermos terminales."
    ],
    [
     "¿Cómo explica el modelo del proceso dual que un día se ría y otro esté hundido?",
