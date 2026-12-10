@@ -1554,7 +1554,7 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "hf-kant",
    "sec": 2,
-   "txt": "Kant: qué puedo conocer. Su objeción a una psicología científica es el reto al que respondieron Fechner y Wundt."
+   "txt": "Kant: qué puedo conocer, y por qué su pregunta no es psicológica, aunque la percepción «de arriba abajo» de Helmholtz parezca confirmarla."
   },
   {
    "k": "hf-analitica",
@@ -1764,7 +1764,7 @@ const PUENTES_PSI_DATOS = {
   {
    "k": "hf-aa",
    "sec": 6,
-   "txt": "Aristóteles: la lógica y la definición por género y diferencia, el modelo clásico de concepto que Rosch puso en duda."
+   "txt": "Aristóteles: la lógica y la abstracción, con la que el entendimiento capta lo universal a partir de los casos concretos. De ahí viene el modelo clásico de concepto que Rosch puso en duda."
   },
   {
    "k": "hf-racionalismo",
